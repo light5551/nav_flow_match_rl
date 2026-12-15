@@ -1,0 +1,56 @@
+site_name: Flow Policy Fine-Tuning for Vision-Based Navigation
+site_url: https://light5551.github.io/nav_flow_web/
+site_description: A vision-based navigation policy combining Conditional Flow Matching and reward-guided reinforcement learning.
+site_author: Sergey A. Glazunov, Maria V. Ryzhikh, Mark M. Zaslavskiy, Alexander A. Kozhukhov
+
+# One-page project site: the page navigation is implemented with anchors in docs/index.md.
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+
+nav:
+  - Project: index.md
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_css:
+  - assets/css/extra.css
+
+# MathJax configuration must load before the MathJax runtime.
+extra_javascript:
+  - assets/js/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

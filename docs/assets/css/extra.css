@@ -1,0 +1,140 @@
+/* Use Material theme variables throughout so both palettes remain readable. */
+.md-grid {
+  max-width: 1180px;
+}
+
+.md-typeset h1 {
+  max-width: 58rem;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.md-typeset h2[id],
+.md-typeset h3[id] {
+  scroll-margin-top: 6rem;
+}
+
+.project-subtitle {
+  max-width: 54rem;
+  margin-top: -0.35rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 1.18rem;
+  line-height: 1.55;
+}
+
+.project-authors {
+  margin-top: 1.15rem;
+  color: var(--md-default-fg-color--light);
+  line-height: 1.7;
+}
+
+.project-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1.1rem 0 1.7rem;
+}
+
+.paper-status {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.85rem;
+}
+
+.section-nav {
+  position: sticky;
+  top: var(--md-header-height, 2.4rem);
+  z-index: 4;
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  margin: 1.2rem 0 2.2rem;
+  padding: 0.55rem 0.15rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  background: var(--md-default-bg-color);
+  scrollbar-width: thin;
+  white-space: nowrap;
+}
+
+.section-nav a {
+  display: inline-block;
+  padding: 0.38rem 0.72rem;
+  border-radius: 0.35rem;
+  color: var(--md-default-fg-color);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.section-nav a:hover,
+.section-nav a:focus-visible {
+  color: var(--md-accent-fg-color);
+  background: var(--md-accent-bg-color);
+}
+
+.quick-facts {
+  max-width: 52rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.quick-facts table {
+  width: 100%;
+}
+
+.quick-facts td:first-child {
+  width: 30%;
+  color: var(--md-default-fg-color--light);
+  font-weight: 600;
+}
+
+.project-figure {
+  margin: 1.8rem auto 2.2rem;
+  text-align: center;
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  max-width: 880px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.55rem;
+  background: var(--md-default-bg-color);
+}
+
+.project-figure-wide img {
+  max-width: 1040px;
+}
+
+.project-figure figcaption {
+  max-width: 900px;
+  margin: 0.65rem auto 0;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.md-typeset table:not([class]) th {
+  white-space: normal;
+}
+
+@media screen and (max-width: 600px) {
+  .md-typeset h1 {
+    font-size: 1.75rem;
+  }
+
+  .project-subtitle {
+    font-size: 1.03rem;
+  }
+
+  .section-nav {
+    margin-top: 0.9rem;
+  }
+
+  .quick-facts td:first-child {
+    width: 38%;
+  }
+}
